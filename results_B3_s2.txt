@@ -1,0 +1,2 @@
+EVAL arm=B3 seed=2 after=D2 T1=2.4824 T2=2.2209
+EVAL arm=B3 seed=2 after=D3 T1=5.5894 T2=5.4162 T3=0.2140
