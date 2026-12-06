@@ -1,0 +1,2 @@
+EVAL arm=A seed=2 after=D2 T1=2.4159 T2=2.0424
+EVAL arm=A seed=2 after=D3 T1=5.6813 T2=5.3316 T3=0.1247
