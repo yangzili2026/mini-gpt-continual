@@ -1,1 +1,2 @@
 EVAL arm=D seed=3 after=D2 T1=2.4389 T2=2.1633
+EVAL arm=D seed=3 after=D3 T1=5.7663 T2=5.6126 T3=0.1704
