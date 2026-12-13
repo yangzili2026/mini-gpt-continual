@@ -19,13 +19,14 @@ A byte-level mini GPT written from scratch in C++ — no ML frameworks, just lin
 
 - Continual-learning experiments: self-replay, replay buffers / 持续学习实验：自回放、回放缓冲区
 - Free UTF-8 verifier for generated text / 免费的生成文本 UTF-8 校验器
+- H3 and six ablation studies: not run; future work / H3 与六组消融实验：尚未运行，列入后续工作
 - More lessons and scaling experiments / 更多课程与规模实验
 
 ## Author / 作者
 
 **Zili Yang（杨子立）** — middle-school student researcher / 中学生研究者
 
-Contact: yangzili_2026@qq.com
+Contact: yangzili_2026@foxmail.com
 
 ## Project structure / 项目结构（2026-10-18 快照）
 
@@ -52,7 +53,8 @@ cpp/                    全部 C++/CUDA 源码（lesson1–7 + 实验变体）
 - `实验战役总报告.md` — 三实验汇总 + 模型数据全家福
 - `小语料过拟合实验报告.md` — 灾难性遗忘三组对照（论文 §4.1 预实验）
 - `注意力残差对比报告.md`、`Dropout对比报告.md` — 结构改造对照实验
-- `论文草稿_免费验证器_v4.docx` — 论文最新稿（v4）
+- `论文草稿_免费验证器_v4.docx` — 历史论文稿（v4）
+- 当前论文版本：**v5 终版（2026-12-13）**，见下方 Paper / 论文
 
 ## Data sources / 数据来源（大语料不入库，按配方重建）
 
@@ -63,4 +65,10 @@ cpp/                    全部 C++/CUDA 源码（lesson1–7 + 实验变体）
 
 ## Paper / 论文
 
-《没有奖励模型，AI 还能自我复习吗？——字节级微型语言模型的免费验证器、自我回放与逐代坍缩》草稿 v4，全部代码与实验可复现。
+**Current version / 当前版本：v5 终版（2026-12-13）。**
+
+《没有奖励模型，AI 还能自我复习吗？——字节级微型语言模型的免费验证器、自我回放与逐代坍缩》
+
+六代递归实验已完成；H3 与六组消融尚未运行，已明确列入后续工作。
+
+仓库中的 v4 及更早论文稿仅作历史记录；阅读、引用与提交请以 **v5 终版**为准。
