@@ -1,0 +1,14 @@
+G0 已读取存档 gpt6_g0.bin
+LOSS 9.2566
+G1 已读取存档 G1.bin
+LOSS 3.9392
+G2 已读取存档 G2.bin
+LOSS 3.5332
+G3 已读取存档 G3.bin
+LOSS 2.9992
+G4 已读取存档 G4.bin
+LOSS 2.2742
+G5 已读取存档 G5.bin
+LOSS 1.5397
+G6 已读取存档 G6.bin
+LOSS 0.9468
