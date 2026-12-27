@@ -1,0 +1,18 @@
+[PASS] UTF8 valid Chinese+ASCII coverage=1
+[PASS] UTF8 reject overlong E0 80 AF
+[PASS] UTF8 reject surrogate ED A0 80
+[PASS] UTF8 reject >U+10FFFF F4 90 80 80
+[PASS] UTF8 reject truncated 3-byte at EOF
+[PASS] UTF8 byte coverage 3/4 = 0.75 (not step ratio)
+[PASS] DFA constrained 50k random bytes 100% strict UTF-8
+已读取存档 gpt6_g0.bin
+score_pool mean diff between newline/random candidates = 7.9477
+[PASS] score_pool per-candidate scores differ (not shared batch mean)
+[PASS] score_pool all 16 candidates in first batch distinct
+clean single-chain pool: mean self-NLL=2.1315 nats (ln256=5.5452), mean strict byte cov=0.9942
+[PASS] clean self-NLL consistent with single-chain sampling (no cross-chain jumps)
+[PASS] clean G0 single-chain UTF-8 byte coverage above random baseline
+DFA pool min valid-prefix len = 127 / 129 (boundary-trim-only candidates = 32/32)
+[PASS] DFA pool 100% strict UTF-8 up to trailing char boundary (0 mid-stream errors)
+[PASS] Replay batch slots w[0..T] all explicitly written
+SELFTEST ALL PASS (fails=0)
