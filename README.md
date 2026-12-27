@@ -76,8 +76,9 @@ English title: *Can AI Rehearse Itself Without a Reward Model? Free Structural V
 
 ### Download / 下载
 
+- [English version — PDF (16 pages)](./Self_Rehearsal_Without_a_Reward_Model_EN.pdf) — 排版验收版，适合直接阅读和打印
+- [English version — DOCX](./Self_Rehearsal_Without_a_Reward_Model_EN.docx) — Full English editable version of the cleaned paper
 - [中文清洁版（DOCX）](./论文_免费验证器_v5_中文清洁版_杨子立_杨茂巍.docx) — 已去除面向作者的提示文字，作者信息已更新
-- [English version (DOCX)](./Self_Rehearsal_Without_a_Reward_Model_EN.docx) — Full English translation of the cleaned version
 
 六代递归实验已完成；H3 与六组消融尚未运行，论文中已明确列入后续工作。
 
