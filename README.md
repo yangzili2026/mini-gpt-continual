@@ -22,11 +22,12 @@ A byte-level mini GPT written from scratch in C++ — no ML frameworks, just lin
 - H3 and six ablation studies: not run; future work / H3 与六组消融实验：尚未运行，列入后续工作
 - More lessons and scaling experiments / 更多课程与规模实验
 
-## Author / 作者
+## Authors / 作者
 
-**Zili Yang（杨子立）** — middle-school student researcher / 中学生研究者
+- **Zili Yang（杨子立）** — first author and corresponding author / 第一作者兼通讯作者
+- **Maowei Yang（杨茂巍）** — second author / 第二作者
 
-Contact: yangzili_2026@foxmail.com
+Contact / 联系方式：yangzili_2026@foxmail.com
 
 ## Project structure / 项目结构（2026-10-18 快照）
 
@@ -45,7 +46,7 @@ cpp/                    全部 C++/CUDA 源码（lesson1–7 + 实验变体）
   lesson6_gpt.cu        视野 128 字节版（GPU）
   lesson7_attres.cpp    注意力残差实验版（Kimi 论文简化复刻）
   gpt*.bin              模型权重存档（用户要求保留，见 .gitignore 备注）
-根目录                  语料构建脚本、实验报告、论文草稿、遗忘热力图
+根目录                  语料构建脚本、实验报告、论文、遗忘热力图
 ```
 
 ## Experiment reports / 实验报告
@@ -54,7 +55,7 @@ cpp/                    全部 C++/CUDA 源码（lesson1–7 + 实验变体）
 - `小语料过拟合实验报告.md` — 灾难性遗忘三组对照（论文 §4.1 预实验）
 - `注意力残差对比报告.md`、`Dropout对比报告.md` — 结构改造对照实验
 - `论文草稿_免费验证器_v4.docx` — 历史论文稿（v4）
-- 当前论文版本：**v5 终版（2026-12-13）**，见下方 Paper / 论文
+- 当前论文版本：**v5 中文清洁版与英文版（2026-12-27）**，见下方 Paper / 论文
 
 ## Data sources / 数据来源（大语料不入库，按配方重建）
 
@@ -65,10 +66,19 @@ cpp/                    全部 C++/CUDA 源码（lesson1–7 + 实验变体）
 
 ## Paper / 论文
 
-**Current version / 当前版本：v5 终版（2026-12-13）。**
+**Current version / 当前版本：v5 中文清洁版与英文版（2026-12-27）。**
 
-《没有奖励模型，AI 还能自我复习吗？——字节级微型语言模型的免费验证器、自我回放与逐代坍缩》
+Authors / 作者：**Zili Yang（杨子立）**、**Maowei Yang（杨茂巍）**。
 
-六代递归实验已完成；H3 与六组消融尚未运行，已明确列入后续工作。
+中文题目：《没有奖励模型，AI 还能自我复习吗？——字节级微型语言模型中的免费结构验证器、自我回放与逐代坍缩》
 
-仓库中的 v4 及更早论文稿仅作历史记录；阅读、引用与提交请以 **v5 终版**为准。
+English title: *Can AI Rehearse Itself Without a Reward Model? Free Structural Verifiers, Self-Replay, and Recursive Model Collapse in Byte-Level Miniature Language Models*
+
+### Download / 下载
+
+- [中文清洁版（DOCX）](./论文_免费验证器_v5_中文清洁版_杨子立_杨茂巍.docx) — 已去除面向作者的提示文字，作者信息已更新
+- [English version (DOCX)](./Self_Rehearsal_Without_a_Reward_Model_EN.docx) — Full English translation of the cleaned version
+
+六代递归实验已完成；H3 与六组消融尚未运行，论文中已明确列入后续工作。
+
+仓库中的 v4、2026-12-13 旧 v5 及更早论文稿仅作历史记录；阅读与引用请优先使用上述 **2026-12-27 中文清洁版或英文版**。早期 `论文批注版_给七年级读者.pdf` 面向初学者讲解，不属于当前投稿清洁稿。
